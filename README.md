@@ -1,49 +1,72 @@
 # Alzheimer Disease Stage Classification
 
-## Overview
+This repository contains a public-safe machine learning notebook for Alzheimer disease stage classification. The project is intended as a technical demonstration of a classification workflow, with the important limitation that private medical data and trained model artifacts are not included in the public repository.
 
-This project explores machine learning methods for classifying stages of Alzheimer disease. The repository is organized around model development, prediction workflows, and evaluation of classification performance.
+This project is not a diagnostic tool.
 
-## Features
+## What This Project Shows
 
-- Machine learning workflow for disease stage classification
-- Structured approach to training or prediction
-- Focus on model evaluation and interpretability
-- Foundation for further healthcare AI experimentation
-
-## Technical Approach
-
-The project applies supervised learning methods to classify disease stage categories. The workflow is intended to separate data preparation, model training, prediction, and evaluation so that results can be tested and improved more clearly.
+- Notebook-based machine learning workflow
+- Image classification structure for disease stage categories
+- Public documentation around medical and data limitations
+- Clean repository boundary that avoids publishing private datasets
+- A starting point for improving evaluation and reproducibility
 
 ## Repository Structure
 
-- `README.md` project documentation
-- `src/` or project source files, if present
-- `public/` static assets, if used
-- `package.json` or requirements files, depending on the toolchain
+```text
+.
+├── Alzheimer-Disease-Stage-Classification.ipynb
+├── README.md
+└── .gitignore
+```
 
-## Setup
+## Technical Approach
 
-- Clone the repository
-- Install dependencies using the included package manager or requirements file
-- Prepare local data only if permitted and safe
-- Run the application or model workflow using the available scripts
+The notebook is organized around a supervised classification workflow. In a full private environment, that workflow would typically include data preparation, model training or loading, prediction, and evaluation.
 
-## Usage
+The public version is intentionally small. It avoids committing medical image datasets, private research data, or large trained weights. That makes the repository easier to review safely, but it also means the notebook may require local data preparation before it can be fully rerun.
 
-- Use the project as a classification workflow demonstration
-- Review model inputs, outputs, and evaluation logic
-- Keep medical, private, or restricted datasets out of the public repository
+## Local Setup
+
+Create a Python environment with the machine learning libraries used in the notebook.
+
+```powershell
+python -m venv .venv
+.\\.venv\\Scripts\\Activate.ps1
+pip install jupyter numpy pandas matplotlib scikit-learn torch torchvision
+jupyter notebook
+```
+
+Open:
+
+```text
+Alzheimer-Disease-Stage-Classification.ipynb
+```
+
+## Data Policy
+
+Do not commit:
+
+- Medical images tied to real people
+- Private datasets
+- Raw research data
+- Large trained model artifacts
+- Local experiment output
+
+If a public sample dataset or synthetic example is added later, document its source and license clearly.
 
 ## Limitations
 
-- This project is for technical and educational demonstration only
-- It should not be used for medical diagnosis
-- The public version may not include private datasets or trained model artifacts
+- The public repository does not include the full dataset.
+- The notebook is for technical review and education only.
+- It should not be used for diagnosis, treatment decisions, or clinical evaluation.
+- Reproducibility depends on local data availability and environment setup.
 
 ## Future Improvements
 
-- Add a safe sample dataset or synthetic example
-- Improve documentation of the model pipeline
-- Add evaluation metrics and plots
-- Add tests for data preprocessing and prediction functions
+- Add a synthetic or clearly licensed sample dataset.
+- Add an environment file with exact dependencies.
+- Add evaluation plots and confusion matrix output.
+- Separate preprocessing, model code, and evaluation into reusable modules.
+- Add notes on dataset assumptions and class balance.
