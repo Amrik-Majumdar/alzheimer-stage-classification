@@ -56,6 +56,12 @@ Do not commit:
 
 If a public sample dataset or synthetic example is added later, document its source and license clearly.
 
+## Legal and Safety Notes
+
+- [Disclaimer](DISCLAIMER.md): this project is not a diagnostic tool or medical device.
+- [Privacy Notes](PRIVACY.md): do not publish patient data or private medical datasets.
+- [Security Policy](SECURITY.md): report data exposure or repository safety issues privately.
+
 ## Limitations
 
 - The public repository does not include the full dataset.
